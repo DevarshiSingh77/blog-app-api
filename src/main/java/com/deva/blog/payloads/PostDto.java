@@ -1,8 +1,10 @@
 package com.deva.blog.payloads;
 
 import java.util.Date;
+import java.util.HashSet;
+import java.util.Set;
 
-
+import com.deva.blog.model.Comment;
 
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -25,6 +27,8 @@ public class PostDto {
 	
 	private CategoryDto category;
 	private UserDto user;
+	
+	private Set<CommentDto> comments=new HashSet<>();
 	
 //	The field names in Post.java and PostDto.java must be the same — the types can be different (Category vs CategoryDto), ModelMapper handles that automatically.
 	
